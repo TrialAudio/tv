@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "versionKey": "microg",
+  "versionName": "0.003",
+  "updatedAt": "2026-12-11T12:08:58Z",
+  "basePackage": "app.revanced.android.gms",
+  "baseVersion": "7.6.1",
+  "sizeBytes": 113696359,
+  "sha256": "a6a9a270d5d02443665b270939043ecc0c6052d703993831071e033d23b1b1dc",
+  "sources": [],
+  "patches": []
+}
