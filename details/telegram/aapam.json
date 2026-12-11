@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "versionKey": "telegram",
-  "versionName": "0.001",
-  "updatedAt": "2026-11-04T22:33:05Z",
+  "versionName": "0.002",
+  "updatedAt": "2026-12-11T12:08:10Z",
   "basePackage": "org.telegram.messenger.web",
   "baseVersion": "12.8.3",
-  "sizeBytes": 83696730,
-  "sha256": "d3c6fe41676939dab30e6935822d09f9fd1ccfd02ef6302c872e626ec838a007",
+  "sizeBytes": 82766821,
+  "sha256": "5a9d1b7d98eeeefa49484f27384dff4e7f0e8f8500d3e679e8a8a3e691d9cf54",
   "sources": [
     {
       "name": "aapam",
-      "version": "1.5.0",
+      "version": "1.9.1",
       "url": "https://github.com/WZSE/aapam-patches",
       "author": "WZSE"
     }

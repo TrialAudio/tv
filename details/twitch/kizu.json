@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "versionKey": "twitch",
-  "versionName": "0.002",
-  "updatedAt": "2026-11-06T17:18:52Z",
+  "versionName": "0.003",
+  "updatedAt": "2026-12-11T12:08:10Z",
   "basePackage": "tv.twitch.android.app",
   "baseVersion": "31.3.1",
-  "sizeBytes": 181734530,
-  "sha256": "d13aabbfc16a5220e83ae34893fbd6754dd3b1f745a34f097bbfc0203a6d3882",
+  "sizeBytes": 181773231,
+  "sha256": "746f7c4f565df3f5cb648e3b549bb4755fec732ceccd0ac7f86fa62a92dbf37a",
   "sources": [
     {
       "name": "Kizu",

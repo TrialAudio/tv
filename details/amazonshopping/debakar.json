@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "versionKey": "amazonshopping",
-  "versionName": "0.001",
-  "updatedAt": "2026-11-04T22:34:14Z",
+  "versionName": "0.002",
+  "updatedAt": "2026-12-11T12:08:10Z",
   "basePackage": "com.amazon.mShop.android.shopping",
   "baseVersion": "32.13.2.100",
-  "sizeBytes": 243248425,
-  "sha256": "3f089e953da0a60dd567704d48f43dd9fb53597100c185af7d7428e6a709c493",
+  "sizeBytes": 197224594,
+  "sha256": "5d16c69671775d82fd828965e12194e26da4d310b82732fa75edcaa8bdc04ea5",
   "sources": [
     {
       "name": "Debakar",

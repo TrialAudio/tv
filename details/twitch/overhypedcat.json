@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "versionKey": "twitch",
-  "versionName": "0.001",
-  "updatedAt": "2026-11-04T21:57:49Z",
+  "versionName": "0.002",
+  "updatedAt": "2026-12-11T12:08:10Z",
   "basePackage": "tv.twitch.android.app",
   "baseVersion": "31.8.0",
-  "sizeBytes": 348827025,
-  "sha256": "f84ce01cf8c7af4ad489374d90bac8720c7723d77bbd4798e4b7273498776603",
+  "sizeBytes": 322919731,
+  "sha256": "b8b5b340fa936dddbee2a8b9f2171b9cedc803b21c16ad408fb6c87cb4526022",
   "sources": [
     {
       "name": "Overhypedcat",
-      "version": "2.1.5",
+      "version": "4.9.0",
       "url": "https://github.com/Overhypedcat/overhypedcat-twitch-patches",
       "author": "Overhypedcat"
     }
@@ -27,13 +27,38 @@
       "source": "Overhypedcat"
     },
     {
+      "name": "Song removal",
+      "description": "Takes the songs a streamer plays out of the stream's sound (Shazam names the song, its clean copy comes from YouTube, and it is subtracted live), and adds the Ear condom, a limit on how loud the stream's sound gets. Both are switched in the video player's Options.",
+      "source": "Overhypedcat"
+    },
+    {
       "name": "Block ad servers",
       "description": "Blocks Twitch's banner, display and feed ads (edge.ads.twitch.tv) and its tracking servers inside the app.",
       "source": "Overhypedcat"
     },
     {
-      "name": "Detailed log setting",
-      "description": "Adds a Detailed log switch to Settings, Preferences. While it is on, a detailed log of the ad blocker and the video player's connections is written to Downloads.",
+      "name": "Highest quality",
+      "description": "Adds a Highest quality switch to the video player's Options: with it on, every stream starts at its highest quality instead of Auto. A quality chosen afterwards stays as chosen.",
+      "source": "Overhypedcat"
+    },
+    {
+      "name": "Patch settings",
+      "description": "Adds a Patch settings group to the app's Settings (VPN servers for the quality unlock, and Debug mode: a live log window and a log file in Downloads), and the patches' switches to the video player's Options.",
+      "source": "Overhypedcat"
+    },
+    {
+      "name": "Patch switches in the vertical view",
+      "description": "Adds a Patches row to the video player's Options in the vertical view, which opens the patches' switches (the vertical view's Options can't hold them itself).",
+      "source": "Overhypedcat"
+    },
+    {
+      "name": "Interface",
+      "description": "Adds an Interface row to Patch settings with switches, all off until switched on, that hide the stories on Home, the banners above chat (top gifters, hype train, predictions, polls, the pinned message), the gift and subscribe buttons beside full screen chat, and on-screen celebrations, and that open the app on Home's Following tab.",
+      "source": "Overhypedcat"
+    },
+    {
+      "name": "Quality unlock",
+      "description": "Unlocks the higher qualities (1440p) Twitch offers only in some countries: a stream's playlist is also asked for through your WireGuard VPN server, and when it offers more, that stream plays through the VPN. Nothing else in the app uses it. Servers are added in Settings, Patch settings.",
       "source": "Overhypedcat"
     }
   ]

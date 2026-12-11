@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "versionKey": "twitch",
-  "versionName": "0.002",
-  "updatedAt": "2026-11-06T17:18:52Z",
+  "versionName": "0.003",
+  "updatedAt": "2026-12-11T12:08:10Z",
   "basePackage": "tv.twitch.android.app",
   "baseVersion": "31.8.0",
-  "sizeBytes": 348708318,
-  "sha256": "afe73fde5c6798ca42512293b527bb6f13c1b2f3e0bfc07dd864acdbf58da293",
+  "sizeBytes": 322309504,
+  "sha256": "af55f3a52b548085597965d252d6730205d1ff37bec8e181fdc98a57fc6b7551",
   "sources": [
     {
       "name": "Ryykitty",

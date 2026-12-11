@@ -2,17 +2,17 @@
   "schema": 1,
   "versionKey": "telegram",
   "versionName": "0.001",
-  "updatedAt": "2026-11-04T22:32:29Z",
+  "updatedAt": "2026-12-11T12:08:10Z",
   "basePackage": "org.telegram.messenger.web",
   "baseVersion": "12.10.1",
-  "sizeBytes": 77576183,
-  "sha256": "be59951aaf31d5d561b5c1e17c7a08bde4af6d3caf264fc0cb3c37afd8367623",
+  "sizeBytes": 76629890,
+  "sha256": "82d544181bf57a38202a03a2781f6d9ba39177426ca539eaa31e9398aa638cbc",
   "sources": [
     {
       "name": "Doom",
       "version": "1.23.1",
-      "url": "https://github.com/rushiranpise/morphe-patches",
-      "author": "rushiranpise"
+      "url": "https://github.com/rushiforai/morphe-patches",
+      "author": "rushiforai"
     }
   ],
   "patches": [

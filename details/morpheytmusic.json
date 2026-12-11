@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "versionKey": "morpheytmusic",
-  "versionName": "0.014",
-  "updatedAt": "2026-11-06T17:18:52Z",
+  "versionName": "0.015",
+  "updatedAt": "2026-12-11T12:08:10Z",
   "basePackage": "com.google.android.apps.youtube.music",
-  "baseVersion": "9.30.53",
-  "sizeBytes": 81387069,
-  "sha256": "e04fbc80c1ea23daaed86815cff52a78bb1227115c1ec5d98e22f33de4484a5c",
+  "baseVersion": "9.35.54",
+  "sizeBytes": 82892467,
+  "sha256": "5d58002fd9ce081c2624166ee091a3cebf4ad8d3d882242157a0e08bc2283031",
   "sources": [
     {
       "name": "Morphe Patches",
-      "version": "2.1.0",
+      "version": "2.5.0",
       "url": "https://github.com/MorpheApp/morphe-patches"
     }
   ],
@@ -18,6 +18,16 @@
     {
       "name": "Hide ads",
       "description": "Adds options to hide fullscreen ads, Premium promotions and video ads.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Disable audio ducking",
+      "description": "Adds an option to keep the volume unchanged when another app plays a short sound, such as a notification.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "No automatic mix",
+      "description": "Adds an option to play a single song without filling the queue with a mix. The mix becomes autoplay songs instead, so the autoplay setting decides whether it plays.",
       "source": "Morphe Patches"
     },
     {
@@ -31,18 +41,38 @@
       "source": "Morphe Patches"
     },
     {
+      "name": "Discord Rich Presence",
+      "description": "Adds an option to show the playing track on your Discord profile.",
+      "source": "Morphe Patches"
+    },
+    {
       "name": "Disable dislike redirection",
       "description": "Adds an option to prevent skipping to the next track when the dislike button is pressed.",
       "source": "Morphe Patches"
     },
     {
       "name": "Downloads",
-      "description": "Adds support to download songs, albums and playlists using the in-app download button, either with an external downloader app or inside YouTube Music.",
+      "description": "Adds support to download songs, albums, and playlists using the in-app download button, either inside YouTube Music or with an external downloader app, and exports songs and videos saved by the app to the device.",
       "source": "Morphe Patches"
     },
     {
       "name": "Jam queue sharing",
       "description": "Shares the host queue and playback controls through an authenticated Jam bridge. Root installation is not supported.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Queue likes filter",
+      "description": "Adds an option to remove songs with few likes from auto-generated mixes and radio, using the like counts of Return YouTube Dislike. Playlists and albums are left unchanged.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "A-B loop",
+      "description": "Adds an option to loop part of a song by long-pressing the seekbar to set the loop start and end.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Pause when muted",
+      "description": "Adds an option to pause playback when the system volume is muted, and to resume it when the volume is raised.",
       "source": "Morphe Patches"
     },
     {
@@ -66,8 +96,23 @@
       "source": "Morphe Patches"
     },
     {
+      "name": "Sonos Cast",
+      "description": "Adds an option to stream the audio to Sonos and other UPnP speakers on the same Wi-Fi network from the Cast button.",
+      "source": "Morphe Patches"
+    },
+    {
       "name": "SoundProof",
       "description": "Adds an option to skip tracks of artists reported as AI in the SoundProof community database.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Disable swipe to change track",
+      "description": "Adds options to disable changing the track by swiping left or right on the player or the miniplayer.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Apple Music animated artwork",
+      "description": "Adds an option to show the animated album artwork of Apple Music in the player.",
       "source": "Morphe Patches"
     },
     {
@@ -81,23 +126,28 @@
       "source": "Morphe Patches"
     },
     {
-      "name": "Hide buttons",
-      "description": "Adds options to hide the cast, history, notification, search, voice search, sound search, and Library New buttons.",
-      "source": "Morphe Patches"
-    },
-    {
       "name": "Hide music action buttons",
       "description": "Adds options to hide action buttons under the player.",
       "source": "Morphe Patches"
     },
     {
       "name": "Navigation bar",
-      "description": "Adds options to hide navigation bar, labels and buttons.",
+      "description": "Adds options to hide and change the bottom navigation bar (such as the Upgrade button) and the upper navigation toolbar.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Disable auto captions",
+      "description": "Adds an option to disable captions from being automatically enabled.",
       "source": "Morphe Patches"
     },
     {
       "name": "Custom font",
       "description": "Adds an option to show the app with the device system font or a custom TTF or OTF font file instead of YouTube Sans.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Glass menus",
+      "description": "Adds an option to show the menus as frosted glass, with the content behind the menu blurred. This patch works on Android 12 and newer.",
       "source": "Morphe Patches"
     },
     {
@@ -117,7 +167,7 @@
     },
     {
       "name": "Third-party lyrics",
-      "description": "Adds an option to show synced lyrics with experience enhancement from 19+ providers in the lyrics panel.",
+      "description": "Adds synced lyrics from 20+ providers with word-sync karaoke, translation, romanization, ruby, fullscreen, sharing and offline dictionaries.",
       "source": "Morphe Patches"
     },
     {
@@ -171,8 +221,8 @@
       "source": "Morphe Patches"
     },
     {
-      "name": "Play albums songs",
-      "description": "Adds an option to play the song version of album tracks instead of music videos.",
+      "name": "Play album songs",
+      "description": "Adds an option to play the songs of albums instead of their music videos.",
       "source": "Morphe Patches"
     },
     {
@@ -181,8 +231,8 @@
       "source": "Morphe Patches"
     },
     {
-      "name": "Disable DRC audio",
-      "description": "Adds an option to disable DRC (Dynamic Range Compression) audio.",
+      "name": "Android Auto third-party apps",
+      "description": "Allows third-party Android Auto apps, such as DriveDeck, Gearslip, AARE and Flywheel, to browse Home and Library. Any installed app can then browse YouTube Music.",
       "source": "Morphe Patches"
     },
     {
@@ -191,13 +241,8 @@
       "source": "Morphe Patches"
     },
     {
-      "name": "Force original audio",
-      "description": "Adds an option to always use the original audio track.",
-      "source": "Morphe Patches"
-    },
-    {
       "name": "Enable audio/video switch",
-      "description": "Adds an option to switch between the audio and the video version of a track by redirecting videoId.",
+      "description": "Adds an option to switch between the song and the music video of a track without YouTube Music Premium, and for tracks the app has no other version for.",
       "source": "Morphe Patches"
     },
     {
@@ -246,6 +291,11 @@
       "source": "Morphe Patches"
     },
     {
+      "name": "Open system share sheet",
+      "description": "Adds an option to always open the system share sheet instead of the in-app share sheet.",
+      "source": "Morphe Patches"
+    },
+    {
       "name": "Spoof video streams",
       "description": "Adds options to spoof the client video streams to fix playback.",
       "source": "Morphe Patches"
@@ -256,8 +306,28 @@
       "source": "Morphe Patches"
     },
     {
+      "name": "Disable DRC audio",
+      "description": "Adds options to disable DRC (Dynamic Range Compression) audio and loudness normalization.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Force original audio",
+      "description": "Adds an option to always use the original audio track.",
+      "source": "Morphe Patches"
+    },
+    {
       "name": "Skip silence",
       "description": "Adds an option to automatically skip silent pauses in audio playback.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Video effects",
+      "description": "Adds an option to change the colors of videos or add visual effects, such as black and white.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Remember video quality",
+      "description": "Adds options to set default video qualities and remember the last selected video quality.",
       "source": "Morphe Patches"
     },
     {

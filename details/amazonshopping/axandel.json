@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "versionKey": "amazonshopping",
+  "versionName": "0.001",
+  "updatedAt": "2026-12-11T12:08:10Z",
+  "basePackage": "com.amazon.mShop.android.shopping",
+  "baseVersion": "32.19.0.100",
+  "sizeBytes": 183244750,
+  "sha256": "55530265c3e32708e0ca0fa4ebc26603b7cace35272474fc7bf4f3cd0e450a2a",
+  "sources": [
+    {
+      "name": "Axandel",
+      "version": "1.2.2",
+      "url": "https://github.com/Axandel/amazon-amoled-patches",
+      "author": "Axandel"
+    }
+  ],
+  "patches": [
+    {
+      "name": "AMOLED dark theme",
+      "description": "Pure black backgrounds for the whole app: web pages (products, search, cart...) and native screens. Text and dark icons are lightened; product photos are never altered. Do not combine with another \"Dark mode\" patch.",
+      "source": "Axandel"
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "versionKey": "telegram",
-  "versionName": "0.001",
-  "updatedAt": "2026-11-04T22:32:41Z",
+  "versionName": "0.002",
+  "updatedAt": "2026-12-11T12:08:10Z",
   "basePackage": "org.telegram.messenger.web",
   "baseVersion": "12.9.2",
-  "sizeBytes": 85798354,
-  "sha256": "c89db65ab88baeed390c2f3782880ed114d71ae165b960490e6d0a1fe7b4822c",
+  "sizeBytes": 84856157,
+  "sha256": "5cb506e0199c2c46c7c571626060670af0809a8232694f47a424f4ed86dc9d69",
   "sources": [
     {
       "name": "Paresh",

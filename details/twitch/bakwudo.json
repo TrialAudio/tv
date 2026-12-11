@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "versionKey": "twitch",
-  "versionName": "0.001",
-  "updatedAt": "2026-11-04T21:57:20Z",
+  "versionName": "0.002",
+  "updatedAt": "2026-12-11T12:08:10Z",
   "basePackage": "tv.twitch.android.app",
   "baseVersion": "31.3.1",
-  "sizeBytes": 180780083,
-  "sha256": "0da372efd9c9c2c7fd3449c907127b9f2d6085970140bb0cd3a9cd15afc4cf0f",
+  "sizeBytes": 180818784,
+  "sha256": "c34bb476831c9a1009c7d3dc4460b880d0709731f1ff1955f2846e741640150e",
   "sources": [
     {
       "name": "Bakwudo",

@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "versionKey": "telegram",
-  "versionName": "0.002",
-  "updatedAt": "2026-11-06T17:18:52Z",
+  "versionName": "0.003",
+  "updatedAt": "2026-12-11T12:08:10Z",
   "basePackage": "org.telegram.messenger.web",
   "baseVersion": "12.10.1",
-  "sizeBytes": 77563895,
-  "sha256": "d5186fbe8c831d6f1fbe5f3567edbcfefcb2197eaefe385703585443de1409d1",
+  "sizeBytes": 76662658,
+  "sha256": "6f48b73a8a93598ba6b938f152e49b0abeb65ad8741462bd977468da85e5fee1",
   "sources": [
     {
       "name": "Ineednotitle",
-      "version": "2.2.8",
+      "version": "2.4.0",
       "url": "https://github.com/ineednotitle/Proteus-Patches",
       "author": "ineednotitle"
     }

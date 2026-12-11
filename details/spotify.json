@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "versionKey": "spotify",
-  "versionName": "0.001",
-  "updatedAt": "2026-11-06T17:18:52Z",
+  "versionName": "0.002",
+  "updatedAt": "2026-12-11T12:08:10Z",
   "basePackage": "com.spotify.music",
   "baseVersion": "9.1.94.1929",
-  "sizeBytes": 155686552,
-  "sha256": "9e7bab3bdb4b5c3c8b8696bc4703a501526b0c318dc0da41a5506a585e1b1815",
+  "sizeBytes": 155727590,
+  "sha256": "7a5f55e93cc575f3fca5761ec8d7f50a289998cb843915626250edacdff24380",
   "sources": [
     {
       "name": "Pablobaro",
-      "version": "1.0.0",
+      "version": "1.2.0",
       "url": "https://github.com/pablobaro/pablobaro-morphe-patches",
       "author": "pablobaro"
     }
@@ -27,13 +27,13 @@
       "source": "Pablobaro"
     },
     {
-      "name": "Hide playlist ads",
-      "description": "Removes ads embedded into playlists.",
+      "name": "Hide video ads",
+      "description": "Disables the video ad plugin of the now playing view.",
       "source": "Pablobaro"
     },
     {
-      "name": "Hide video ads",
-      "description": "Disables the video ad plugin of the now playing view.",
+      "name": "Hide playlist ads",
+      "description": "Removes ads embedded into playlists.",
       "source": "Pablobaro"
     },
     {

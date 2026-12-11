@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "versionKey": "morpheyt",
-  "versionName": "0.016",
-  "updatedAt": "2026-11-06T17:18:52Z",
+  "versionName": "0.017",
+  "updatedAt": "2026-12-11T12:08:10Z",
   "basePackage": "com.google.android.youtube",
-  "baseVersion": "21.30.216",
-  "sizeBytes": 222203447,
-  "sha256": "8978fcdcf6db9cee03a0b1b200e5e01f7655890e8014c52a129e3b3322f5904a",
+  "baseVersion": "21.35.448",
+  "sizeBytes": 223224127,
+  "sha256": "1128864376d56acc9ee101e099f9a956bdd099a4f0abf8b2a2a51615d6acb36c",
   "sources": [
     {
       "name": "Morphe Patches",
-      "version": "2.1.0",
+      "version": "2.5.0",
       "url": "https://github.com/MorpheApp/morphe-patches"
     }
   ],
@@ -26,13 +26,28 @@
       "source": "Morphe Patches"
     },
     {
+      "name": "Autoplay control",
+      "description": "Adds a player button and a rule for the next video: playlists and queues go on, a Mix stops after a number of videos, a suggested video never plays.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Casting",
+      "description": "Adds options to keep the Cast session connected when selecting a different video or closing the player, and to cast without ads. Casting without ads requires YouTube 21.23 or newer.",
+      "source": "Morphe Patches"
+    },
+    {
       "name": "Channel search",
       "description": "Adds an option to search inside the channel that is currently open instead of searching all of YouTube.",
       "source": "Morphe Patches"
     },
     {
+      "name": "Comment search",
+      "description": "Adds a button to the comments to show only the loaded comments that contain the searched words.",
+      "source": "Morphe Patches"
+    },
+    {
       "name": "Disable continue watching prompt",
-      "description": "Adds an option to keep autoplay going instead of pausing with a \"Continue watching\" prompt after a period of inactivity.",
+      "description": "Adds an option to keep autoplay going instead of pausing with a \"Continue watching\" prompt after a period of inactivity, or to always show the autoplay countdown at the end of the video.",
       "source": "Morphe Patches"
     },
     {
@@ -76,8 +91,28 @@
       "source": "Morphe Patches"
     },
     {
+      "name": "Hold gesture",
+      "description": "Adds options to change the playback speed, to keep it and to run actions by dragging after tapping and holding the video player.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Loop count",
+      "description": "Adds a player settings menu item to choose how many times the app loops a video, before it plays the next video. In a playlist, the loop count is remembered for each video.",
+      "source": "Morphe Patches"
+    },
+    {
       "name": "Loop video",
       "description": "Adds an option to loop videos and display loop video button in the video player.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Mark as watched",
+      "description": "Adds an item to the menus of videos in the feeds that adds the video to your watch history without playing it.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "On-the-go player",
+      "description": "Adds an option to open a panel with large playback controls from the On-the-go item of the video player menu. While the panel is open, the lock screen media controls have seek buttons.",
       "source": "Morphe Patches"
     },
     {
@@ -93,6 +128,26 @@
     {
       "name": "Play all",
       "description": "Adds an option to play all the videos from a channel and to display play all button in the video player.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Playlist improvements",
+      "description": "Adds options to widen playlist drag handles, reorder videos by long press, hide removal confirmations, and restore the old button that opens the playlist below the player.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Playlist button",
+      "description": "Adds an option to display a button in the video player that opens the playlist panel.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Playlist search",
+      "description": "Adds a button to playlist pages to search the videos of that playlist.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Open post images in fullscreen",
+      "description": "Adds an option to open the images of posts in fullscreen with one tap, instead of the posts feed.",
       "source": "Morphe Patches"
     },
     {
@@ -116,28 +171,13 @@
       "source": "Morphe Patches"
     },
     {
-      "name": "Search comments",
-      "description": "Adds a button to the comments to show only the loaded comments that contain the searched words.",
-      "source": "Morphe Patches"
-    },
-    {
       "name": "Seekbar",
-      "description": "Adds options to show old seekbar thumbnails, disable precise seeking when swiping up on the seekbar, slide to seek instead of playing at 2x speed when pressing and holding, tapping the player seekbar to seek, hiding the video player seekbar, enabling seeking in live streams, and expanding the live stream DVR duration.",
-      "source": "Morphe Patches"
-    },
-    {
-      "name": "Skip live Shorts",
-      "description": "Automatically skips live streams that appear in the Shorts feed.",
+      "description": "Adds options to show old seekbar thumbnails, disable precise seeking when swiping up on the seekbar, slide to seek instead of playing at 2x speed when pressing and holding, tapping the player seekbar to seek, hiding the video player seekbar, enabling seeking in live streams, customizing the seekbar thumb with an image or GIF, moving the seekbar progress continuously, and expanding the live stream DVR duration.",
       "source": "Morphe Patches"
     },
     {
       "name": "Swipe controls",
       "description": "Adds options to enable and configure volume and brightness swipe controls.",
-      "source": "Morphe Patches"
-    },
-    {
-      "name": "Watch later improvements",
-      "description": "Adds options to widen the drag handles of the Watch later videos and to hide the snackbar shown after removing a video.",
       "source": "Morphe Patches"
     },
     {
@@ -167,12 +207,12 @@
     },
     {
       "name": "Hide player overlay buttons",
-      "description": "Adds options to hide the Cast button, the player Autoplay, Captions, Previous & Next buttons, and to hide or change the opacity of the player control buttons background.",
+      "description": "Adds options to hide the player Cast, Autoplay, Captions, Previous & Next buttons, and to hide or change the opacity of the player control buttons background.",
       "source": "Morphe Patches"
     },
     {
       "name": "Captions",
-      "description": "Adds options to disable captions from being automatically enabled, select a preferred and a secondary caption language, add more auto-translate languages, and show captions in stable blocks and in picture-in-picture. Stable blocks and bilingual captions work with YouTube 21.15 and newer, on Android 10 and newer.",
+      "description": "Adds options to disable captions from being automatically enabled, select a preferred and a secondary caption language, add more auto-translate languages, show captions in stable blocks and in picture-in-picture, and copy the transcript. Stable blocks and bilingual captions work with YouTube 21.15 and newer, on Android 10 and newer.",
       "source": "Morphe Patches"
     },
     {
@@ -192,7 +232,7 @@
     },
     {
       "name": "Disable auto feed refresh",
-      "description": "Adds an option to stop feeds from refreshing automatically after they become outdated.",
+      "description": "Adds options to stop the Home and Subscriptions feeds from refreshing automatically after they become outdated, to keep the watch history when a Short opened from it is closed (YouTube 21.30 and newer), and to stop the Home feed from refreshing when the Home button is tapped.",
       "source": "Morphe Patches"
     },
     {
@@ -212,12 +252,17 @@
     },
     {
       "name": "Change form factor",
-      "description": "Adds an option to change the UI appearance to a phone, tablet, or automotive device.",
+      "description": "Adds options to change the UI appearance to a phone, tablet, or automotive device, and to use the automotive layout and auto-hide the navigation bar on a car display.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Glass menus",
+      "description": "Adds an option to show the menus as frosted glass, with the content behind the menu blurred. This patch works on Android 12 and newer.",
       "source": "Morphe Patches"
     },
     {
       "name": "Ambient mode",
-      "description": "Forces Ambient mode on and adds options to bypass power saving restrictions for Ambient mode and disable it entirely or in fullscreen.",
+      "description": "Adds Enhanced Ambient mode and options to force Ambient mode on, bypass its power saving restrictions, and disable it entirely or in fullscreen.",
       "source": "Morphe Patches"
     },
     {
@@ -316,13 +361,18 @@
       "source": "Morphe Patches"
     },
     {
+      "name": "Ungroup notifications",
+      "description": "Adds an option to show every video of the notifications that YouTube groups by channel as its own notification.",
+      "source": "Morphe Patches"
+    },
+    {
       "name": "Restore original titles",
       "description": "Adds an option to show the original video titles, video descriptions and channel descriptions instead of the auto-translated ones.",
       "source": "Morphe Patches"
     },
     {
       "name": "Playback in feeds",
-      "description": "Adds the 'Playback in feeds' setting of YouTube to the Morphe settings, where it is always available even if YouTube hides it.",
+      "description": "Adds the 'Playback in feeds' setting of YouTube to the Morphe settings, where it is always available even if YouTube hides it, and an option to show the seek buttons of the videos that play in feeds.",
       "source": "Morphe Patches"
     },
     {
@@ -347,7 +397,7 @@
     },
     {
       "name": "Fullscreen video scale",
-      "description": "Adds options to stretch or zoom videos to fill the screen in fullscreen mode.",
+      "description": "Adds options to stretch or zoom videos to fill the screen in fullscreen mode, or to align videos to the top or bottom of the screen.",
       "source": "Morphe Patches"
     },
     {
@@ -366,13 +416,28 @@
       "source": "Morphe Patches"
     },
     {
+      "name": "Fullscreen playlist panel",
+      "description": "Adds an option to show the playlist panel over the fullscreen player on tablets, instead of exiting fullscreen.",
+      "source": "Morphe Patches"
+    },
+    {
       "name": "Disable playlist autoplay",
       "description": "Adds an option to stop a playlist from automatically advancing to the next video.",
       "source": "Morphe Patches"
     },
     {
+      "name": "Reverse playlist autoplay",
+      "description": "Adds an option to autoplay playlists in reverse order, from the last video to the first.",
+      "source": "Morphe Patches"
+    },
+    {
       "name": "Return YouTube Dislike",
       "description": "Adds an option to show the dislike count of videos with Return YouTube Dislike, and the like count and like ratio on the thumbnails of feed videos.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Return YouTube Username",
+      "description": "Adds an option to show channel names instead of handles in comments, below the video title and in Shorts.",
       "source": "Morphe Patches"
     },
     {
@@ -386,13 +451,23 @@
       "source": "Morphe Patches"
     },
     {
+      "name": "Shorts action buttons",
+      "description": "Adds Clear Screen and Download buttons to the Shorts player. The Clear Screen button works with YouTube 21.20 and newer.",
+      "source": "Morphe Patches"
+    },
+    {
       "name": "Shorts autoplay",
-      "description": "Adds options to automatically play the next Short.",
+      "description": "Adds options to automatically play the next Short, and a Shorts player menu item to turn it on or off.",
       "source": "Morphe Patches"
     },
     {
       "name": "Shorts icon style",
       "description": "Adds an option to change the style of the Shorts action button icons.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Enable Shorts scrolling in incognito",
+      "description": "Adds an option to scroll through Shorts while in incognito mode.",
       "source": "Morphe Patches"
     },
     {
@@ -422,7 +497,7 @@
     },
     {
       "name": "Hide status bar",
-      "description": "Adds an option to hide the system status bar. Swipe down from the top edge to show it for a moment.",
+      "description": "Adds options to hide the system status bar, always or only in the tabletop mode of foldable devices. Swipe down from the top edge to show it for a moment.",
       "source": "Morphe Patches"
     },
     {
@@ -437,7 +512,7 @@
     },
     {
       "name": "Wide search bar",
-      "description": "Adds a wide search bar to the top of the home and subscription feed.",
+      "description": "Adds a wide search bar to the top of the home, subscription, notifications and You tabs.",
       "source": "Morphe Patches"
     },
     {
@@ -481,6 +556,11 @@
       "source": "Morphe Patches"
     },
     {
+      "name": "Android Auto parked app mode",
+      "description": "Declares YouTube a parked video app, so Android Auto (early access only) and DriveDeck (available now) list it on the car screen by themselves. Android Auto still needs Unknown sources in its developer settings for a patched app.",
+      "source": "Morphe Patches"
+    },
+    {
       "name": "PoToken provider",
       "description": "Adds option to get PoToken using an external PoToken minter app.",
       "source": "Morphe Patches"
@@ -488,6 +568,11 @@
     {
       "name": "Sanitize sharing links",
       "description": "Removes the tracking query parameters from shared links.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Ghost mode",
+      "description": "Adds a ghost mode to watch videos without affecting YouTube watch history or recommendations.",
       "source": "Morphe Patches"
     },
     {
@@ -522,7 +607,7 @@
     },
     {
       "name": "Disable DRC audio",
-      "description": "Adds an option to disable DRC (Dynamic Range Compression) audio.",
+      "description": "Adds options to disable DRC (Dynamic Range Compression) audio and loudness normalization.",
       "source": "Morphe Patches"
     },
     {
@@ -551,6 +636,11 @@
       "source": "Morphe Patches"
     },
     {
+      "name": "Video effects",
+      "description": "Adds an option to change the colors of videos or add visual effects, such as black and white. This patch works with YouTube 20.51 and newer.",
+      "source": "Morphe Patches"
+    },
+    {
       "name": "Remember live stream playback position",
       "description": "Adds an option to remember the playback position of an ongoing live stream and resume from there when reopening that live stream.",
       "source": "Morphe Patches"
@@ -568,6 +658,11 @@
     {
       "name": "Playback speed",
       "description": "Adds options to customize available playback speeds, set a default playback speed, and show a speed dialog button in the video player.",
+      "source": "Morphe Patches"
+    },
+    {
+      "name": "Replay slower button",
+      "description": "Adds options to rewind and play part of the video at a slower speed, with a player button or by swiping left on the video.",
       "source": "Morphe Patches"
     },
     {

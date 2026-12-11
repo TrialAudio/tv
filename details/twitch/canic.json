@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "versionKey": "twitch",
-  "versionName": "0.001",
-  "updatedAt": "2026-11-04T21:57:08Z",
+  "versionName": "0.002",
+  "updatedAt": "2026-12-11T12:08:10Z",
   "basePackage": "tv.twitch.android.app",
   "baseVersion": "30.5.0",
-  "sizeBytes": 211294561,
-  "sha256": "72cb352744614519b71759b34a6bdc2c4bc9e7c2e232ebadf0c7222f12fefa9a",
+  "sizeBytes": 190576789,
+  "sha256": "ce3f31e72b002a65be09b8549631a693e5ed4760fab6b0aef176bf37e480e9fd",
   "sources": [
     {
       "name": "Canic",

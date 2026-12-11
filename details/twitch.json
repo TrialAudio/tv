@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "versionKey": "twitch",
-  "versionName": "0.001",
-  "updatedAt": "2026-11-04T21:56:20Z",
+  "versionName": "0.002",
+  "updatedAt": "2026-12-11T12:08:10Z",
   "basePackage": "tv.twitch.android.app",
   "baseVersion": "30.7.2",
-  "sizeBytes": 210550535,
-  "sha256": "1a4a8abaa4c18e37c76330a37166e8c7443585576181b996c0b69012bfabbd44",
+  "sizeBytes": 189619783,
+  "sha256": "caf6067bb5452c2a874a9df8c9657b83e9a7896b4a06dabaa606200793ebf1d6",
   "sources": [
     {
       "name": "aRandomHooman",
